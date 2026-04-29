@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/ilac-takip/sw.js', { scope: '/ilac-takip/' })})}
